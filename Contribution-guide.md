@@ -53,7 +53,7 @@ We have quite a few different labels. This is what they are:
 
 1. `bug`: A bug
 
-2. `enhancement`: New feature or request
+2. `Feature`: New feature or request
 
 3. `Waiting on OP`: Waiting on the OP (original poster) to respond either accepting or denying suggestions.
 
