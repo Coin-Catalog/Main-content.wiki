@@ -65,7 +65,7 @@ If you have an idea for a feature open an issue with the feature request templat
 ### Explain how a contribution gets accepted after it’s been submitted.
 The reviews that will review your issue or PR are:
 
-[@ethan-master-coding](https://github.com/ethan-master-coding)
+[@not-a-ethan](https://github.com/not-a-ethan)
 
 
 When you submit an issue for PR check-in daily it's better the more often you can check in. This is because the reviews will probably suggest changes to improve it before it we merge it.
