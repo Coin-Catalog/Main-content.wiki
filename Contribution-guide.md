@@ -44,6 +44,13 @@ When writing a new entry for a coin make sure to use the [templates](https://git
    </details>
    <details>
      <summary>Reverse</summary>
+       <img src="https://user-images.githubusercontent.com/92686703/189495090-91e4884d-62aa-40df-a63d-df07552a2f98.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189495111-56d29b8d-361d-4b44-824a-591020294ae1.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189495130-2a8bc8fa-0e79-4146-add8-5c335fc40c0b.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189495141-23eb94b8-c6ae-4d43-ae36-87f803b1e78b.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189495164-95c4b6f6-a1ae-45f9-8835-aff63601248d.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189495191-31b4da89-396b-41f3-a713-870f1e40a3fb.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189495206-ff5c1b92-abdd-4298-90c9-61eb116fd904.png" />
    </details>
 </details>
 
