@@ -26,6 +26,26 @@ For something that is bigger than a one or two-line fix:
 3. If you like the change and think the project could use it:
     * Be sure you have followed the code style for the project.
 
+## Writing a new entry for a coin
+
+When writing a new entry for a coin make sure to use the [templates](https://github.com/Coin-Catalog/Coin-catalog.github.io/tree/main/Code%20Templates). And for images for the coins edit the images below to get the coins you need.
+ 
+<details>
+  <summary>Images</summary>
+   <details>
+     <summary>Obverse</summary>
+       <img src="https://user-images.githubusercontent.com/92686703/189494847-30d89678-b1bf-414e-9737-391855cab6a3.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189494849-a3976676-0192-49e0-8fdb-e6dd8e8733f7.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189494850-90534177-d1c0-400b-a86e-4a1232c3f19d.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189494856-90a4acc1-3a5f-40ef-b70d-5d8bd47383d0.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189494861-77f8911a-bd35-456e-bec5-6482ca89355a.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189494862-af69e78e-dd5c-4057-b9d5-ed2f4698dba1.png" />
+       <img src="https://user-images.githubusercontent.com/92686703/189494870-000995f9-1c44-43d7-8b7d-dd992924c6b4.png" />
+   </details>
+   <details>
+     <summary>Reverse</summary>
+   </details>
+</details>
 
 ## How to report a bug
 
